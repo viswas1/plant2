@@ -1,0 +1,11 @@
+venv/
+env/
+
+__pycache__/
+*.pyc
+
+dataset/
+dataset_split/
+
+*.npy
+*.pkl
